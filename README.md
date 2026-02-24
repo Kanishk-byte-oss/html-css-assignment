@@ -1,6 +1,6 @@
 # HTML & CSS Assignments 🎨
 
-Collection of web projects from my HTML/CSS coursework — **completely redesigned with fresh, modern themes!**
+Collection of web projects from my HTML/CSS coursework — featuring fresh, modern themes and designs!
 
 ---
 
@@ -25,13 +25,13 @@ Collection of web projects from my HTML/CSS coursework — **completely redesign
 | **Nursery**     | 🌿 Botanical green theme with plant illustrations | Plant nursery with fresh colors |
 | **Photography** | 📷 Elegant dark gallery with gold accents | Minimalist photography portfolio "LENS" |
 | **Surfing**     | 🌊 Ocean-inspired with wave animations | Surfing lessons pricing & spots |
-| **SVG**         | ✨ Professional brand guidelines page | Custom "biswyaa" SVG logo showcase |
+| **SVG**         | ✨ Professional brand guidelines page | Custom "kanishk_singh" SVG logo showcase |
 
 ---
 
-## 🎨 Design Updates
+## 🎨 Design Features
 
-All 11 websites have been **completely redesigned** with:
+All 11 websites include:
 - ✅ Unique visual themes for each project
 - ✅ Modern color palettes and gradients
 - ✅ Improved typography and spacing
@@ -82,14 +82,14 @@ HTML-CSS Assignments/
 
 ## 👨‍💻 Author
 
-**Biswajeet Rout** (biswyaa)
+**Kanishk Singh Rout** (kanishk_singh)
 
-- 📧 biswyaa@gmail.com
-- 📍 Navi Mumbai, India
-- 🔗 [GitHub](https://github.com/biswyaa28)
-- 🔗 [LinkedIn](https://linkedin.com/in/biswajeet-rout-881378321/)
-- 🔗 [Instagram](https://instagram.com/biswyaa/)
+- 📧 kanishk_singh@gmail.com
+- 📍 Your City, India
+- 🔗 [GitHub](https://github.com/kanishk_singh28)
+- 🔗 [LinkedIn](https://linkedin.com/in/kanishk-singh/)
+- 🔗 [Instagram](https://instagram.com/kanishk_singh/)
 
 ---
 
-**Total Projects:** 11 | **Redesigned:** ✅ | **Brainrot Level:** Maximum 💀
+**Total Projects:** 11 | **Brainrot Level:** Maximum 💀

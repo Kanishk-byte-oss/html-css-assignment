@@ -51,10 +51,10 @@
         y="120"
         text-anchor="middle"
         fill="url(#gradient)"
-    >biswyaa</text>
+    >kanishk_singh</text>
 
     <!-- Outline effect -->
-    <text class="outline" x="400" y="120" text-anchor="middle">biswyaa</text>
+    <text class="outline" x="400" y="120" text-anchor="middle">kanishk_singh</text>
 
     <!-- Underline accent -->
     <line
