@@ -1,6 +1,6 @@
 # HTML & CSS Assignments 🎨
 
-Collection of web projects from my HTML/CSS coursework — featuring fresh, modern themes and designs!
+A curated collection of 11 modern web projects showcasing HTML5 and CSS3 expertise. Each project features unique designs, smooth animations, and fully responsive layouts built from scratch.
 
 ---
 
@@ -41,11 +41,23 @@ All 11 websites include:
 
 ---
 
-## 🚀 Usage
+## 🚀 Quick Start
 
-1. Navigate to any project folder
-2. Open `index.html` in a browser
-3. All projects are responsive and mobile-friendly
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/Kanishk-byte-oss/html-css-assignment.git
+   ```
+
+2. Navigate to any project folder:
+## 💻 Technologies & Techniques
+
+- **HTML5** - Semantic markup, accessibility best practices
+- **CSS3** - CSS Grid, Flexbox, CSS Animations, Gradients, Transforms
+- **SVG** - Scalable vector graphics and custom animations
+- **Responsive Design** - Mobile-first approach, media queries
+- **Modern Design** - Dark mode, smooth transitions, micro-interactions
+- **Performance** - Optimized images, clean code, fast load times
+4. All projects are fully responsive and optimized for mobile, tablet, and desktop
 
 ---
 
@@ -70,15 +82,21 @@ HTML-CSS Assignments/
 │   └── webdev/         # Web dev agency page
 ├── css/
 │   ├── bookstore/      # Book showcase with DNA animation
-│   ├── canvas/         # Productivity app landing
-│   ├── nursery/        # Plant nursery
-│   ├── photography/    # Photography portfolio
-│   ├── surfing/        # Surf school
-│   └── svg/            # SVG logo brand guidelines
-└── README.md
-```
+## 👨‍💻 About Me
 
+**Kanishk Singh** | Web Developer & Designer
+
+I'm passionate about creating beautiful, functional web experiences. This project collection demonstrates my proficiency in modern HTML5 and CSS3 techniques, responsive design principles, and creative UI/UX implementation.
+
+**Get in touch:**
+- 📧 Email: kanishk_singh@gmail.com
+- 🔗 GitHub: [@Kanishk-byte-oss](https://github.com/Kanishk-byte-oss)
+- 💼 LinkedIn: [Kanishk Singh](https://linkedin.com/in/kanishk-singh/)
 ---
+
+**Total Projects:** 11 | **Code Quality:** Production Ready ✨ | **Fun Factor:** Maximum 💀
+
+Feel free to explore, fork, and use these projects as inspiration for your own web development journey!kanishk_singh/)
 
 ## 👨‍💻 Author
 
